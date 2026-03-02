@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mitron | Creative Digital Portfolio</title>
+    <meta name="description" content="Коллекция из 10 современных веб-шаблонов: от лендингов до React-магазинов.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="glow-bg"></div>
+
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">MITRON<span>.DEV</span></div>
+            <nav class="nav">
+                <a href="#projects" class="nav-link">Проекты</a>
+                <a href="https://t.me/O00000F" target="_blank" class="nav-link tg-link">Telegram</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="badge">Portfolio 2026</div>
+                <h1 class="hero-title">Цифровая Эстетика <span>в Коде</span></h1>
+                <p class="hero-subtitle">Я создаю современные веб-интерфейсы, где чистота кода встречается с безупречным
+                    дизайном. Исследуйте коллекцию из 10 уникальных проектов.</p>
+                <div class="filter-wrapper">
+                    <button class="filter-btn active" data-filter="all">Все проекты</button>
+                    <button class="filter-btn" data-filter="vanilla">Vanilla JS</button>
+                    <button class="filter-btn" data-filter="react">React App</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <div class="bento-grid" id="project-grid">
+                    <!-- Заполняется динамически через script.js -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="logo">MITRON<span>.DEV</span></div>
+            <p>&copy; 2026 Crafted by Mitron. All rights reserved.</p>
+            <div class="socials">
+                <a href="https://t.me/O00000F" target="_blank">Telegram</a>
+                <a href="https://github.com/mitron1337" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

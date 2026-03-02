@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MODA | Магазин Стильной Одежды</title>
+    <meta name="description" content="Мини-магазин модной одежды. Качественные ткани и современные фасоны.">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;600&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">MODA.</div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#catalog">Каталог</a></li>
+                    <li><a href="#new">Новинки</a></li>
+                    <li><a href="#sale">Sale</a></li>
+                </ul>
+            </nav>
+            <button class="burger" aria-label="Открыть меню"><span></span></button>
+            <div class="header__icons">
+                <div class="cart-icon" id="cart-btn">
+                    Корзина (<span id="cart-count">0</span>)
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <aside class="filters">
+            <h3>Категории</h3>
+            <ul class="filter-list">
+                <li class="active" data-category="all">Все</li>
+                <li data-category="men">Мужское</li>
+                <li data-category="women">Женское</li>
+                <li data-category="accessories">Аксессуары</li>
+            </ul>
+        </aside>
+
+        <section class="catalog">
+            <div class="catalog-grid" id="catalog-grid">
+                <!-- Товары -->
+            </div>
+
+            <div class="pagination">
+                <button class="active">1</button>
+                <button>2</button>
+                <button>3</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Модальное окно корзины -->
+    <div class="modal" id="cart-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Ваша Корзина</h2>
+            <div id="cart-items">
+                <!-- Элементы корзины -->
+            </div>
+            <div class="cart-total">
+                Итого: <span id="total-price">0</span> сум
+            </div>
+            <button class="btn btn--primary checkout-btn">Оформить заказ</button>
+        </div>
+    </div>
+
+    <!-- Модальное окно товара -->
+    <div class="modal" id="product-modal">
+        <div class="modal-content product-view">
+            <span class="close-modal">&times;</span>
+            <div class="product-view__body">
+                <div class="product-view__img">
+                    <img id="view-img" src="" alt="">
+                </div>
+                <div class="product-view__info">
+                    <h2 id="view-title"></h2>
+                    <p id="view-price"></p>
+                    <p id="view-desc">Эксклюзивная модель из натуральных материалов. Идеально дополнит ваш гардероб.</p>
+                    <button class="btn btn--primary" id="add-to-cart-btn">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 MODA Store. Developed by Mitron. Ваш стиль — наш приоритет.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WANDERLUST | Блог о Путешествиях</title>
+    <meta name="description" content="Записки путешественника: маршруты, советы, красивые места планеты.">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <h1 class="logo">Wanderlust.</h1>
+            <div class="search-bar">
+                <input type="text" placeholder="Поиск приключений...">
+            </div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#categories">Категории</a></li>
+                    <li><a href="#subscribe">Подписка</a></li>
+                </ul>
+            </nav>
+            <button class="burger" aria-label="Открыть меню"><span></span></button>
+        </div>
+    </header>
+
+    <main class="container main-layout">
+        <section class="content">
+            <div class="masonry-grid" id="blog-grid">
+                <!-- Посты -->
+            </div>
+            <div class="load-more">
+                <button class="btn">Загрузить еще</button>
+            </div>
+        </section>
+
+        <aside class="sidebar">
+            <div class="widget about-me">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80"
+                    alt="Author">
+                <h3>Привет, я Лена!</h3>
+                <p>Я путешествую по миру уже 5 лет и делюсь своими самыми яркими впечатлениями здесь.</p>
+            </div>
+
+            <div class="widget categories">
+                <h3>Категории</h3>
+                <ul>
+                    <li><a href="#">Горы (12)</a></li>
+                    <li><a href="#">Пляжи (8)</a></li>
+                    <li><a href="#">Города (15)</a></li>
+                    <li><a href="#">Лайфхаки (5)</a></li>
+                </ul>
+            </div>
+
+            <div class="widget newsletter">
+                <h3>Подписка</h3>
+                <p>Получайте уведомления о новых постах первыми.</p>
+                <form id="newsletter-form">
+                    <input type="email" placeholder="Email" required>
+                    <button type="submit" class="btn btn-full">Подписаться</button>
+                </form>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Модальное окно поста -->
+    <div class="modal" id="post-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <article id="post-detail">
+                <!-- Детали поста -->
+            </article>
+            <section class="comments">
+                <h3>Комментарии</h3>
+                <div id="comments-list"></div>
+                <form id="comment-form">
+                    <textarea placeholder="Ваш комментарий..." required></textarea>
+                    <button type="submit" class="btn">Отправить</button>
+                </form>
+            </section>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Developed by Mitron. Wanderlust Travel Blog. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

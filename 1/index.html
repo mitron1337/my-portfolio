@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кофейня "Аромат" | Свежий кофе и десерты</title>
+    <meta name="description"
+        content="Лучшая кофейня в городе. Свежеобжаренный кофе, домашняя выпечка и уютная атмосфера.">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">
+                <a href="#">АРОМАТ</a>
+            </div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#about" class="nav__link">О нас</a></li>
+                    <li><a href="#menu" class="nav__link">Меню</a></li>
+                    <li><a href="#gallery" class="nav__link">Галерея</a></li>
+                    <li><a href="#reviews" class="nav__link">Отзывы</a></li>
+                    <li><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="burger" aria-label="Открыть меню">
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__container">
+                <h1 class="hero__title">Искусство настоящего кофе</h1>
+                <p class="hero__subtitle">Начните свой день с чашки вдохновения в самом уютном месте города.</p>
+                <a href="#menu" class="btn">Посмотреть меню</a>
+            </div>
+        </section>
+
+        <section id="menu" class="section">
+            <div class="container">
+                <h2 class="section__title">Наше Меню</h2>
+                <div class="menu-grid" id="menu-container">
+                    <!-- Будет заполнено через JS -->
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section bg-light">
+            <div class="container">
+                <h2 class="section__title">Галерея</h2>
+                <div class="slider">
+                    <div class="slider__track">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80"
+                            alt="Кофе">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80"
+                            alt="Интерьер">
+                        <img src="https://images.unsplash.com/photo-1507133750040-4a8f5700e35f?auto=format&fit=crop&w=800&q=80"
+                            alt="Стакан кофе">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="section">
+            <div class="container">
+                <h2 class="section__title">Отзывы</h2>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <p class="review-text">"Самый вкусный раф, который я когда-либо пробовал! Атмосфера просто
+                            волшебная."</p>
+                        <p class="review-author">— Алексей В.</p>
+                    </div>
+                    <div class="review-card">
+                        <p class="review-text">"Обожаю ваши круассаны. Всегда свежие и хрустящие. Рекомендую всем!"</p>
+                        <p class="review-author">— Марина С.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="section bg-light">
+            <div class="container">
+                <h2 class="section__title">Контакты</h2>
+                <div class="contacts-wrapper">
+                    <div class="contacts-info">
+                        <p><strong>Адрес:</strong> ул. Кофейная, 15, Ташкент</p>
+                        <p><strong>Телефон:</strong> +998 90 123 45 67</p>
+                        <p><strong>Время работы:</strong> Пн-Вс: 08:00 - 22:00</p>
+                        <form class="contact-form" id="contact-form">
+                            <input type="text" placeholder="Ваше имя" required>
+                            <input type="email" placeholder="Ваш Email" required>
+                            <textarea placeholder="Сообщение" required></textarea>
+                            <button type="submit" class="btn">Отправить</button>
+                        </form>
+                    </div>
+                    <div class="map" id="map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d187216.51478171128!2d69.13928135894371!3d41.2825125!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b0cc579a0f9%3A0x555ad14dca21355e!2z0KLQsNGI0LrQtdC90YIsINCj0LfQsdC10LrQuNGB0YLQsNC9!5e0!3m2!1sru!2s!4v1709456789012!5m2!1sru!2s"
+                            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 MITRON.DEV | Кофейня "Аромат". Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

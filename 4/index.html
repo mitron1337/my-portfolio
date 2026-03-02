@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRON GYM | Сила и Результат</title>
+    <meta name="description"
+        content="Премиальный фитнес-клуб IRON GYM. Современное оборудование, лучшие тренеры и групповые занятия.">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">IRON<span>GYM</span></div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#about">О клубе</a></li>
+                    <li><a href="#schedule">Расписание</a></li>
+                    <li><a href="#trainers">Тренеры</a></li>
+                    <li><a href="#pricing">Цены</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+            <button class="burger" aria-label="Открыть меню"><span></span></button>
+            <a href="#contact" class="btn btn--small">Записаться</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="video-bg">
+                <!-- Заглушка для видео фона (можно заменить на реальное видео mp4) -->
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=80"
+                    alt="Video Placeholder" class="video-placeholder">
+            </div>
+            <div class="container hero__content">
+                <h1 class="hero__title">ТВОЕ ТЕЛО —<br>ТВОЙ ХРАМ</h1>
+                <p class="hero__subtitle">Начни трансформацию сегодня под руководством профессионалов.</p>
+                <div class="hero__btns">
+                    <a href="#pricing" class="btn btn--primary">Выбрать абонемент</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="trainers" class="section">
+            <div class="container">
+                <h2 class="section-title">Наши Тренеры</h2>
+                <div class="trainers-grid">
+                    <div class="trainer-card">
+                        <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fe?auto=format&fit=crop&w=500&q=80"
+                            alt="Игорь">
+                        <div class="trainer-info">
+                            <h3>Игорь Волков</h3>
+                            <p>Силовой тренинг / Кроссфит</p>
+                        </div>
+                    </div>
+                    <div class="trainer-card">
+                        <img src="https://images.unsplash.com/photo-1548690312-e3b507d17a4d?auto=format&fit=crop&w=500&q=80"
+                            alt="Мария">
+                        <div class="trainer-info">
+                            <h3>Мария Громова</h3>
+                            <p>Йога / Пилатес</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="section bg-dark">
+            <div class="container">
+                <h2 class="section-title">Цены</h2>
+                <div class="pricing-grid">
+                    <div class="price-card">
+                        <h3>Месяц</h3>
+                        <div class="price">400 000 сум</div>
+                        <ul>
+                            <li>Тренажерный зал</li>
+                            <li>Одна тренировка с тренером</li>
+                            <li>Сауна</li>
+                        </ul>
+                        <button class="btn btn--outline">Купить</button>
+                    </div>
+                    <div class="price-card featured">
+                        <div class="badge">Популярно</div>
+                        <h3>3 Месяца</h3>
+                        <div class="price">1 000 000 сум</div>
+                        <ul>
+                            <li>Безлимитный доступ</li>
+                            <li>3 тренировки с тренером</li>
+                            <li>Бассейн и сауна</li>
+                        </ul>
+                        <button class="btn btn--primary">Купить</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section">
+            <div class="container">
+                <h2 class="section-title">Частые вопросы</h2>
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">Нужна ли справка от врача?</button>
+                        <div class="accordion-body">
+                            <p>Для посещения тренажерного зала справка не обязательна, но мы рекомендуем пройти базовое
+                                обследование.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header">Есть ли парковка для клиентов?</button>
+                        <div class="accordion-body">
+                            <p>Да, клиентам клуба предоставляется бесплатная охраняемая парковка на 3 часа.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">IRON GYM</div>
+                <div class="footer-contacts">
+                    <p>+998 71 234 56 78</p>
+                    <p>Ташкент, пр. Амира Темура, 42</p>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 Developed by Mitron. IRON GYM. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

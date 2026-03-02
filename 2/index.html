@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Михаил Кондратьев | Фотограф</title>
+    <meta name="description" content="Портфолио профессионального фотографа. Портреты, пейзажи, репортажная съемка.">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">MK<span>.PHOTO</span></div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#gallery" class="nav__link">Галерея</a></li>
+                    <li><a href="#about" class="nav__link">Обо мне</a></li>
+                    <li><a href="#contact" class="nav__link">Связаться</a></li>
+                </ul>
+            </nav>
+            <button class="burger" aria-label="Открыть меню"><span></span></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero__title">Останавливаю<span>Мгновения</span></h1>
+            </div>
+        </section>
+
+        <section id="gallery" class="section">
+            <div class="container">
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">Все</button>
+                    <button class="filter-btn" data-filter="portraits">Портреты</button>
+                    <button class="filter-btn" data-filter="landscapes">Пейзажи</button>
+                    <button class="filter-btn" data-filter="street">Улицы</button>
+                </div>
+
+                <div class="gallery-grid" id="gallery-grid">
+                    <!-- Заполняется через JS -->
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section section--dark">
+            <div class="container container--flex">
+                <div class="about__image">
+                    <img src="https://images.unsplash.com/photo-1554080353-a576cf803bda?auto=format&fit=crop&w=600&q=80"
+                        alt="Фотограф Михаил">
+                </div>
+                <div class="about__content">
+                    <h2 class="section__title">Михаил Кондратьев</h2>
+                    <p>Фотография для меня — это способ увидеть мир под другим углом. Я занимаюсь профессиональной
+                        съемкой более 8 лет, специализируюсь на глубоких портретах и атмосферных ландшафтах.</p>
+                    <p>Каждый кадр — это история, которую мы пишем вместе.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Developed by Mitron. MK.PHOTO. Все права сохранены.</p>
+            <div class="socials">
+                <a href="#">Instagram</a>
+                <a href="#">Behance</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно -->
+    <div id="modal" class="modal">
+        <span class="modal-close">&times;</span>
+        <img id="modal-img" class="modal-content" src="" alt="">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

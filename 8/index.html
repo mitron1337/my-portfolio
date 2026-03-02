@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUTURE-CONF 2026 | Конференция по ИИ</title>
+    <meta name="description"
+        content="Главное событие года в мире искусственного интеллекта. Спикеры из Google, OpenAI и Microsoft.">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">FUTURE<span>CONF</span></div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#speakers">Спикеры</a></li>
+                    <li><a href="#schedule">Расписание</a></li>
+                    <li><a href="#tickets">Билеты</a></li>
+                </ul>
+            </nav>
+            <button class="burger" aria-label="Открыть меню"><span></span></button>
+            <a href="#register" class="btn btn--header">Регистрация</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__content">
+                <div class="event-details">
+                    <span class="date">15-17 Октября, 2026</span>
+                    <span class="location">Ташкент, IT-Парк</span>
+                </div>
+                <h1>Трансформируя <span>Реальность</span></h1>
+                <p>Присоединяйтесь к 5000+ профессионалов на крупнейшей IT-конференции Центральной Азии.</p>
+
+                <div class="countdown" id="countdown">
+                    <div class="time-box"><span id="days">00</span>
+                        <p>Дней</p>
+                    </div>
+                    <div class="time-box"><span id="hours">00</span>
+                        <p>Часов</p>
+                    </div>
+                    <div class="time-box"><span id="minutes">00</span>
+                        <p>Минут</p>
+                    </div>
+                    <div class="time-box"><span id="seconds">00</span>
+                        <p>Секунд</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="speakers" class="section">
+            <div class="container">
+                <h2 class="section-title">Наши Спикеры</h2>
+                <div class="speakers-grid">
+                    <div class="speaker-card">
+                        <div class="speaker-img">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+                                alt="Speaker 1">
+                        </div>
+                        <h3>Д-р Сара Дженкинс</h3>
+                        <p>OpenAI, Head of Research</p>
+                    </div>
+                    <div class="speaker-card">
+                        <div class="speaker-img">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80"
+                                alt="Speaker 2">
+                        </div>
+                        <h3>Марк Андерсон</h3>
+                        <p>Google Cloud, CTO</p>
+                    </div>
+                    <div class="speaker-card">
+                        <div class="speaker-img">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80"
+                                alt="Speaker 3">
+                        </div>
+                        <h3>Елена Петрова</h3>
+                        <p>Yandex, Lead AI Engineer</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="register" class="section bg-gradient">
+            <div class="container">
+                <div class="reg-box">
+                    <h2>Забронируйте место</h2>
+                    <p>Раннее бронирование экономит до 30% стоимости билета.</p>
+                    <form id="reg-form" class="reg-form">
+                        <div class="input-row">
+                            <input type="text" placeholder="Имя" required>
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <select required>
+                            <option value="">Выберите тип билета</option>
+                            <option value="standard">Standard - $100</option>
+                            <option value="pro">Professional - $250</option>
+                            <option value="vip">VIP - $500</option>
+                        </select>
+                        <button type="submit" class="btn btn--primary">Зарегистрироваться</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Developed by Mitron. FUTURE-CONF. Будущее уже здесь.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
